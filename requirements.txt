@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+openai
+python-dotenv
+numpy
+requests
+chromadb
+langchain
+langchain-openai
+langchain-chroma
+langgraph
+sqlalchemy
+psycopg[binary]
